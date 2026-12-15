@@ -4,8 +4,8 @@
 int main () {
 	char ch = 'G';
 	
-	if (my_isalpha(ch) {
-		prinf("True");
+	if (my_isalpha(ch)) {
+		printf("True");
 	} else { 
 		printf("False");
 	}
