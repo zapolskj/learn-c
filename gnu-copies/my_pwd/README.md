@@ -1,2 +1,2 @@
-gcc my_pwd.c -o app \n
+gcc my_pwd.c -o app  
 ./app
