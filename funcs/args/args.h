@@ -1,9 +1,11 @@
 #pragma once
 #include <stddef.h>
+#include <stdbool.h>
 
 typedef struct {
     const char *flag;
     void (*fn)(void);
+    bool priority;
 } opt_t;
 
 void parse_args_raw(int argc, char *argv[], const opt_t *opts, size_t count);
