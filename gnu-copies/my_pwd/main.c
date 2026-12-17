@@ -87,8 +87,8 @@ static const opt_t opts[] = {
 int main(int argc, char *argv[]) {
 	if (argc > 1) {
 		parse_args(argc, argv, opts);		// parse args
-	} 
-	
-	
+	} else {
+		physical();
+	}
 	return 0;
 }
