@@ -17,6 +17,7 @@ static void read_file(const char *path) {
 	if (!fp) {
         perror(path);
         ERRCODE = 1;
+        return;
     }
     
     char buf[4096];
@@ -43,7 +44,7 @@ static void read_file(const char *path) {
 
 
 static const opt_t opts[] = {
-	
+	{ "-", copy_stdin, false}
 };
 
 int main(int argc, char *argv[]) {
